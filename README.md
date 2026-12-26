@@ -12,7 +12,6 @@
 ## Modules
 - `app.py` : interface Streamlit.
 - `dna_core.py` : fonctions bioinformatiques.
-- `data/sequence_adn.fasta` : séquence fournie dans l'énoncé.
 
 ## Conventions et limites
 - Coordonnées en 1-based inclusives sur la séquence initiale.
